@@ -1,0 +1,111 @@
+{
+  "server": {
+    "port": 8765,
+    "host": "127.0.0.1"
+  },
+  "mode": "astrbot",
+  "llm": {
+    "baseUrl": "https://api.deepseek.com/v1",
+    "apiKey": "",
+    "model": "deepseek-chat",
+    "temperature": 0.8,
+    "maxTokens": 800,
+    "contextTurns": 12,
+    "systemPrompt": ""
+  },
+  "tts": {
+    "enabled": true,
+    "engine": "edge",
+    "voice": "zh-CN-XiaoyiNeural",
+    "rate": "+0%",
+    "pitch": "+0Hz",
+    "sapiVoice": "",
+    "fallback": true,
+    "openai": {
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKey": "",
+      "model": "tts-1",
+      "voice": "alloy",
+      "format": "mp3"
+    }
+  },
+  "asr": {
+    "engine": "browser",
+    "baseUrl": "https://api.openai.com/v1",
+    "apiKey": "",
+    "model": "whisper-1",
+    "language": "zh"
+  },
+  "astrbot": {
+    "enabled": true,
+    "wsUrl": "ws://127.0.0.1:6100/ws",
+    "selfId": 10001,
+    "userId": 10000,
+    "userNickname": "小光",
+    "botNickname": "虚拟角色",
+    "groupId": 0,
+    "groupName": "本地群聊",
+    "token": "xgsgdcm1011"
+  },
+  "character": {
+    "name": "小光",
+    "model": "models/_fixture/chibi.pmx",
+    "idleMotion": "",
+    "scale": 1,
+    "lipSensitivity": 1,
+    "autoBlink": true,
+    "headFollow": true,
+    "autoRotate": false,
+    "emotions": {
+      "happy": [
+        "笑い",
+        "にこり",
+        "にっこり",
+        "smile",
+        "joy",
+        "开心",
+        "开心笑",
+        "笑顔"
+      ],
+      "sad": [
+        "悲しみ",
+        "困る",
+        "sad",
+        "伤心",
+        "难过",
+        "悲伤"
+      ],
+      "angry": [
+        "怒り",
+        "angry",
+        "生气",
+        "愤怒"
+      ],
+      "surprised": [
+        "びっくり",
+        "驚き",
+        "surprised",
+        "惊讶",
+        "震惊"
+      ],
+      "shy": [
+        "照れ",
+        "赤面",
+        "shy",
+        "害羞",
+        "脸红"
+      ],
+      "think": [
+        "考える",
+        "think",
+        "思考",
+        "沉思"
+      ],
+      "wink": [
+        "ウィンク",
+        "wink",
+        "眨眼"
+      ]
+    }
+  }
+}
